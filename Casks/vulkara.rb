@@ -3,9 +3,9 @@
 cask "vulkara" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.11.12"
-  sha256 arm:   "02ad7a4d45d308f51cd3875cb1446c6a0845dce05bda158ba71c9000bb430a37",
-         intel: "7c8d8406b7c51dfacb6cd23ea52c1a9ac10351ea28c5db3d94e1b3e9a2c552a4"
+  version "0.11.13"
+  sha256 arm:   "f0514bfe2774f0deb7218319946f8b419925174be3c775b803b87797b4b74e13",
+         intel: "926dc156b73b1dcb01d735c4451379d3f78a54b63aa90622d84f97be66b1ae99"
 
   url "https://github.com/revil-O/VulKara/releases/download/v#{version}/VulKara-#{version}-#{arch}.dmg"
   name "VulKara"
