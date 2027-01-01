@@ -1,8 +1,8 @@
 # The Homebrew cask of the tap revil-O/homebrew-tap, written whole by .github/workflows/release.yml: the placeholders
 # for the version and the DMG's checksum are filled in there. Apple chips only (the Intel build ended with 0.11.16). Change it here, not in the tap.
 cask "vulkara" do
-  version "0.11.20"
-  sha256 "fad749b18aae35c6afe835acbdc96413bb813b598c4bdef2a2a9b893c8e46aca"
+  version "0.11.21"
+  sha256 "e4c3886de5a4fa7152aa2a40c194d74aebc127541673a80205e053fa2f3f306e"
 
   url "https://github.com/revil-O/VulKara/releases/download/v#{version}/VulKara-#{version}-arm64.dmg"
   name "VulKara"
